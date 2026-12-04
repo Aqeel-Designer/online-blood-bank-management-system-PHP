@@ -56,6 +56,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['login'])) {
                 }
             }
         } 
+        //if password/email is incorrect
         else {
             $error = "Incorrect email or password!";
         }
