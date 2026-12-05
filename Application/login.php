@@ -85,7 +85,7 @@ mysqli_close($conn);
             <form action="<?php echo htmlspecialchars($_SERVER["PHP_SELF"]); ?>" method="post">
 
                 <h2>Login</h2>
-
+                <!-- checks if error variable is not empty -->
                 <?php if (!empty($error)) { ?>
                     <div class="error-message"><?php echo $error; ?></div>
                 <?php } ?>
