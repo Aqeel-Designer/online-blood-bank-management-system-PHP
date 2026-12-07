@@ -95,7 +95,7 @@ mysqli_close($conn);
 
                 <button type="submit" name="login">Login</button>
 
-                <p>Don't have an account? <a href="register.php">Register</a></p>
+                <p>Don't have an account? <a href="register.php">Register Now</a></p>
 
             </form>
 
