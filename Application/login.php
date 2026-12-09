@@ -38,7 +38,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['login'])) {
                 }
             }
             else {
-                // Normal login for recipients, hospitals, admin
+                // Normal login for recipients, hospitals and admin
                 $_SESSION['username'] = $row['username'];
                 $_SESSION['email'] = $row['email'];
 
